@@ -1,0 +1,3 @@
+SpeechRecognition>=3.8.1
+PyAudio>=0.2.11
+pocketsphinx>=0.1.15    # optionnel, uniquement si tu veux utiliser sphinx offline
